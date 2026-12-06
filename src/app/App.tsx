@@ -1,5 +1,5 @@
 import { HashRouter, Route, Routes } from 'react-router-dom'
-import { applyFontSize, loadFontSize } from './fontSize'
+import { FontSizeEffect, initFontSize } from './fontSize'
 import { Welcome } from '../screens/Welcome'
 import { Home } from '../screens/Home'
 import { Session } from '../screens/Session'
@@ -10,11 +10,12 @@ import { VerseAdd } from '../screens/VerseAdd'
 import { Recommended } from '../screens/Recommended'
 import { Settings } from '../screens/Settings'
 
-applyFontSize(loadFontSize())
+void initFontSize()
 
 export function App() {
   return (
     <HashRouter>
+      <FontSizeEffect />
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/welcome" element={<Welcome />} />

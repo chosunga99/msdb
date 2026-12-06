@@ -1,6 +1,8 @@
-import { useEffect, useState } from 'react'
+import { useEffect } from 'react'
+import { db, type FontSize } from '../db/db'
+import { useSettings } from '../db/settings'
 
-export type FontSize = 'normal' | 'large' | 'xlarge'
+export type { FontSize }
 
 export const FONT_SIZE_LABELS: Record<FontSize, string> = {
   normal: '보통',
@@ -8,23 +10,34 @@ export const FONT_SIZE_LABELS: Record<FontSize, string> = {
   xlarge: '아주 크게',
 }
 
-// M1 임시 저장소: M2에서 Dexie Settings.fontSize로 옮긴다.
-const KEY = 'msdb.fontSize'
+// 첫 화면이 깜빡이지 않도록 localStorage에 사본을 둔다. 기준 값은 Dexie Settings.fontSize.
+const MIRROR_KEY = 'msdb.fontSize'
 
-export function loadFontSize(): FontSize {
-  const v = localStorage.getItem(KEY)
-  return v === 'large' || v === 'xlarge' ? v : 'normal'
+function readMirror(): FontSize | null {
+  const v = localStorage.getItem(MIRROR_KEY)
+  return v === 'normal' || v === 'large' || v === 'xlarge' ? v : null
 }
 
 export function applyFontSize(size: FontSize) {
   document.documentElement.dataset.fontSize = size
 }
 
-export function useFontSize() {
-  const [size, setSize] = useState<FontSize>(loadFontSize)
+/** 앱 시작 시: 사본으로 바로 적용하고, M1에서 저장한 값이 있으면 DB로 옮긴다. */
+export async function initFontSize() {
+  const mirror = readMirror()
+  applyFontSize(mirror ?? 'normal')
+  if (mirror && !(await db.settings.get('app'))) {
+    const { updateSettings } = await import('../db/settings')
+    await updateSettings({ fontSize: mirror })
+  }
+}
+
+/** 설정이 바뀌면 루트 글자 크기에 반영 */
+export function FontSizeEffect() {
+  const { fontSize } = useSettings()
   useEffect(() => {
-    applyFontSize(size)
-    localStorage.setItem(KEY, size)
-  }, [size])
-  return [size, setSize] as const
+    applyFontSize(fontSize)
+    localStorage.setItem(MIRROR_KEY, fontSize)
+  }, [fontSize])
+  return null
 }
