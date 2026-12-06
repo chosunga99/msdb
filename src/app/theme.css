@@ -36,7 +36,7 @@
     --border: #2a3f3b;
     --text: #e8f1ee;
     --text-sub: #9db5ae;
-    --primary: #5fd0b5; /* 설계 문서: 다크 모드 버튼·링크 #5FD0B5 */
+    --primary: #5fd0b5; /* 다크 모드 보조 강조(링크·보기 전환·선택 표시) */
     --on-primary: #0f1a18;
     --link: #5fd0b5;
     --hidden-cell: #5b7f77;
@@ -136,6 +136,10 @@ button { font: inherit; color: inherit; }
 }
 .btn-cta { background: var(--cta); color: var(--cta-text); border-color: var(--cta); }
 .btn-primary { background: var(--primary); color: var(--on-primary); border-color: var(--primary); }
+/* 다크 모드 주요 버튼은 스토리보드대로 코랄. 민트는 링크·보조 버튼에만 */
+@media (prefers-color-scheme: dark) {
+  .btn-primary { background: var(--cta); color: var(--cta-text); border-color: var(--cta); }
+}
 .btn-text {
   border: none;
   background: none;
