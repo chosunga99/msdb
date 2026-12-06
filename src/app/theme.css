@@ -1,0 +1,170 @@
+/* 디자인 토큰 — 일반 모드 */
+:root {
+  --bg: #f4faf8;
+  --card: #ffffff;
+  --border: #dcebe5;
+  --text: #1e2b29;
+  --text-sub: #56706a;
+  --primary: #0c6a58;
+  --link: #0c6a58;
+  --cta: #ff8c69;
+  --cta-text: #4a1407;
+  --hidden-cell: #c9dcd6;
+
+  /* 등불(두 모드 공통) */
+  --lamp-base: #fff3d6;
+  --lamp-base-border: #f2c9b8;
+  --lamp-flame: #ff8c69;
+  --lamp-core: #ffede6;
+  --lamp-glow: #ffc6b3;
+
+  --radius: 16px;
+  --touch: 44px;
+  color-scheme: light dark;
+}
+
+/* 다크 모드 — 휴대폰 설정을 따른다 */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1a18;
+    --card: #182725;
+    --border: #2a3f3b;
+    --text: #e8f1ee;
+    --text-sub: #9db5ae;
+    --link: #5fd0b5;
+    --hidden-cell: #5b7f77;
+  }
+}
+
+/* 글자 크기 3단계: 루트 font-size */
+html { font-size: 16px; }
+html[data-font-size='large'] { font-size: 18px; }
+html[data-font-size='xlarge'] { font-size: 20px; }
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Noto Sans KR', system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: none;
+}
+
+#root { min-height: 100dvh; }
+
+a { color: var(--link); }
+
+button { font: inherit; color: inherit; }
+
+/* 화면 공통 */
+.screen {
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 56px;
+  padding: 0 8px;
+}
+.topbar h1 {
+  flex: 1;
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+.topbar .spacer { width: var(--touch); }
+
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 8px 20px 24px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+}
+
+.sub { color: var(--text-sub); font-size: 0.9375rem; }
+
+.placeholder {
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  color: var(--text-sub);
+  font-size: 0.875rem;
+}
+
+/* 버튼 */
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  min-width: var(--touch);
+  padding: 0 20px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  font-weight: 700;
+  font-size: 1rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+.btn-cta { background: var(--cta); color: var(--cta-text); border-color: var(--cta); }
+.btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+.btn-text {
+  border: none;
+  background: none;
+  color: var(--link);
+  font-weight: 400;
+  min-height: var(--touch);
+}
+
+.icon-btn {
+  width: var(--touch);
+  height: var(--touch);
+  display: grid;
+  place-items: center;
+  border: none;
+  background: none;
+  border-radius: 12px;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.stack { display: flex; flex-direction: column; gap: 12px; }
+.row { display: flex; gap: 12px; }
+.row > * { flex: 1; }
+
+/* 선택지(세그먼트) */
+.segment { display: flex; gap: 8px; }
+.segment button {
+  flex: 1;
+  min-height: var(--touch);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  cursor: pointer;
+}
+.segment button[aria-pressed='true'] {
+  border-color: var(--link);
+  color: var(--link);
+  font-weight: 700;
+}

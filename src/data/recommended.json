@@ -1,0 +1,332 @@
+[
+ {
+  "group": 1,
+  "title": "처음 외우기",
+  "verses": [
+   {
+    "book": "시편",
+    "chapter": 119,
+    "verse": 105
+   },
+   {
+    "book": "시편",
+    "chapter": 23,
+    "verse": 1
+   },
+   {
+    "book": "빌립보서",
+    "chapter": 4,
+    "verse": 13
+   },
+   {
+    "book": "요한복음",
+    "chapter": 14,
+    "verse": 6
+   },
+   {
+    "book": "시편",
+    "chapter": 46,
+    "verse": 10
+   },
+   {
+    "book": "잠언",
+    "chapter": 3,
+    "verse": 5
+   },
+   {
+    "book": "마태복음",
+    "chapter": 11,
+    "verse": 28
+   },
+   {
+    "book": "고린도후서",
+    "chapter": 5,
+    "verse": 17
+   },
+   {
+    "book": "여호수아",
+    "chapter": 1,
+    "verse": 9
+   },
+   {
+    "book": "이사야",
+    "chapter": 41,
+    "verse": 10
+   },
+   {
+    "book": "로마서",
+    "chapter": 8,
+    "verse": 28
+   },
+   {
+    "book": "요한복음",
+    "chapter": 3,
+    "verse": 16
+   }
+  ]
+ },
+ {
+  "group": 2,
+  "title": "구원과 복음",
+  "verses": [
+   {
+    "book": "로마서",
+    "chapter": 3,
+    "verse": 23
+   },
+   {
+    "book": "로마서",
+    "chapter": 6,
+    "verse": 23
+   },
+   {
+    "book": "로마서",
+    "chapter": 5,
+    "verse": 8
+   },
+   {
+    "book": "에베소서",
+    "chapter": 2,
+    "verse": 8
+   },
+   {
+    "book": "요한복음",
+    "chapter": 1,
+    "verse": 12
+   },
+   {
+    "book": "요한복음",
+    "chapter": 5,
+    "verse": 24
+   },
+   {
+    "book": "요한계시록",
+    "chapter": 3,
+    "verse": 20
+   },
+   {
+    "book": "요한일서",
+    "chapter": 1,
+    "verse": 9
+   },
+   {
+    "book": "로마서",
+    "chapter": 10,
+    "verse": 9
+   },
+   {
+    "book": "사도행전",
+    "chapter": 4,
+    "verse": 12
+   },
+   {
+    "book": "디도서",
+    "chapter": 3,
+    "verse": 5
+   },
+   {
+    "book": "이사야",
+    "chapter": 53,
+    "verse": 5
+   }
+  ]
+ },
+ {
+  "group": 3,
+  "title": "믿음과 평안",
+  "verses": [
+   {
+    "book": "이사야",
+    "chapter": 40,
+    "verse": 31
+   },
+   {
+    "book": "시편",
+    "chapter": 37,
+    "verse": 5
+   },
+   {
+    "book": "빌립보서",
+    "chapter": 4,
+    "verse": 6
+   },
+   {
+    "book": "베드로전서",
+    "chapter": 5,
+    "verse": 7
+   },
+   {
+    "book": "마태복음",
+    "chapter": 6,
+    "verse": 33
+   },
+   {
+    "book": "히브리서",
+    "chapter": 11,
+    "verse": 1
+   },
+   {
+    "book": "히브리서",
+    "chapter": 11,
+    "verse": 6
+   },
+   {
+    "book": "시편",
+    "chapter": 55,
+    "verse": 22
+   },
+   {
+    "book": "예레미야",
+    "chapter": 29,
+    "verse": 11
+   },
+   {
+    "book": "이사야",
+    "chapter": 26,
+    "verse": 3
+   },
+   {
+    "book": "요한복음",
+    "chapter": 14,
+    "verse": 27
+   },
+   {
+    "book": "시편",
+    "chapter": 27,
+    "verse": 1
+   }
+  ]
+ },
+ {
+  "group": 4,
+  "title": "말씀과 기도",
+  "verses": [
+   {
+    "book": "디모데후서",
+    "chapter": 3,
+    "verse": 16
+   },
+   {
+    "book": "여호수아",
+    "chapter": 1,
+    "verse": 8
+   },
+   {
+    "book": "시편",
+    "chapter": 1,
+    "verse": 2
+   },
+   {
+    "book": "히브리서",
+    "chapter": 4,
+    "verse": 12
+   },
+   {
+    "book": "마태복음",
+    "chapter": 4,
+    "verse": 4
+   },
+   {
+    "book": "시편",
+    "chapter": 119,
+    "verse": 11
+   },
+   {
+    "book": "요한복음",
+    "chapter": 15,
+    "verse": 7
+   },
+   {
+    "book": "예레미야",
+    "chapter": 33,
+    "verse": 3
+   },
+   {
+    "book": "마태복음",
+    "chapter": 7,
+    "verse": 7
+   },
+   {
+    "book": "데살로니가전서",
+    "chapter": 5,
+    "verse": 16
+   },
+   {
+    "book": "데살로니가전서",
+    "chapter": 5,
+    "verse": 17
+   },
+   {
+    "book": "데살로니가전서",
+    "chapter": 5,
+    "verse": 18
+   }
+  ]
+ },
+ {
+  "group": 5,
+  "title": "사랑과 삶",
+  "verses": [
+   {
+    "book": "마태복음",
+    "chapter": 22,
+    "verse": 37
+   },
+   {
+    "book": "요한복음",
+    "chapter": 13,
+    "verse": 34
+   },
+   {
+    "book": "요한일서",
+    "chapter": 4,
+    "verse": 19
+   },
+   {
+    "book": "고린도전서",
+    "chapter": 13,
+    "verse": 4
+   },
+   {
+    "book": "갈라디아서",
+    "chapter": 2,
+    "verse": 20
+   },
+   {
+    "book": "갈라디아서",
+    "chapter": 5,
+    "verse": 22
+   },
+   {
+    "book": "로마서",
+    "chapter": 12,
+    "verse": 1
+   },
+   {
+    "book": "로마서",
+    "chapter": 12,
+    "verse": 2
+   },
+   {
+    "book": "미가",
+    "chapter": 6,
+    "verse": 8
+   },
+   {
+    "book": "마태복음",
+    "chapter": 5,
+    "verse": 16
+   },
+   {
+    "book": "고린도전서",
+    "chapter": 10,
+    "verse": 13
+   },
+   {
+    "book": "골로새서",
+    "chapter": 3,
+    "verse": 23
+   }
+  ]
+ }
+]

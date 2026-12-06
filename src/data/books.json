@@ -1,0 +1,398 @@
+[
+ {
+  "order": 1,
+  "name": "창세기",
+  "testament": "구약",
+  "chapters": 50
+ },
+ {
+  "order": 2,
+  "name": "출애굽기",
+  "testament": "구약",
+  "chapters": 40
+ },
+ {
+  "order": 3,
+  "name": "레위기",
+  "testament": "구약",
+  "chapters": 27
+ },
+ {
+  "order": 4,
+  "name": "민수기",
+  "testament": "구약",
+  "chapters": 36
+ },
+ {
+  "order": 5,
+  "name": "신명기",
+  "testament": "구약",
+  "chapters": 34
+ },
+ {
+  "order": 6,
+  "name": "여호수아",
+  "testament": "구약",
+  "chapters": 24
+ },
+ {
+  "order": 7,
+  "name": "사사기",
+  "testament": "구약",
+  "chapters": 21
+ },
+ {
+  "order": 8,
+  "name": "룻기",
+  "testament": "구약",
+  "chapters": 4
+ },
+ {
+  "order": 9,
+  "name": "사무엘상",
+  "testament": "구약",
+  "chapters": 31
+ },
+ {
+  "order": 10,
+  "name": "사무엘하",
+  "testament": "구약",
+  "chapters": 24
+ },
+ {
+  "order": 11,
+  "name": "열왕기상",
+  "testament": "구약",
+  "chapters": 22
+ },
+ {
+  "order": 12,
+  "name": "열왕기하",
+  "testament": "구약",
+  "chapters": 25
+ },
+ {
+  "order": 13,
+  "name": "역대상",
+  "testament": "구약",
+  "chapters": 29
+ },
+ {
+  "order": 14,
+  "name": "역대하",
+  "testament": "구약",
+  "chapters": 36
+ },
+ {
+  "order": 15,
+  "name": "에스라",
+  "testament": "구약",
+  "chapters": 10
+ },
+ {
+  "order": 16,
+  "name": "느헤미야",
+  "testament": "구약",
+  "chapters": 13
+ },
+ {
+  "order": 17,
+  "name": "에스더",
+  "testament": "구약",
+  "chapters": 10
+ },
+ {
+  "order": 18,
+  "name": "욥기",
+  "testament": "구약",
+  "chapters": 42
+ },
+ {
+  "order": 19,
+  "name": "시편",
+  "testament": "구약",
+  "chapters": 150
+ },
+ {
+  "order": 20,
+  "name": "잠언",
+  "testament": "구약",
+  "chapters": 31
+ },
+ {
+  "order": 21,
+  "name": "전도서",
+  "testament": "구약",
+  "chapters": 12
+ },
+ {
+  "order": 22,
+  "name": "아가",
+  "testament": "구약",
+  "chapters": 8
+ },
+ {
+  "order": 23,
+  "name": "이사야",
+  "testament": "구약",
+  "chapters": 66
+ },
+ {
+  "order": 24,
+  "name": "예레미야",
+  "testament": "구약",
+  "chapters": 52
+ },
+ {
+  "order": 25,
+  "name": "예레미야애가",
+  "testament": "구약",
+  "chapters": 5
+ },
+ {
+  "order": 26,
+  "name": "에스겔",
+  "testament": "구약",
+  "chapters": 48
+ },
+ {
+  "order": 27,
+  "name": "다니엘",
+  "testament": "구약",
+  "chapters": 12
+ },
+ {
+  "order": 28,
+  "name": "호세아",
+  "testament": "구약",
+  "chapters": 14
+ },
+ {
+  "order": 29,
+  "name": "요엘",
+  "testament": "구약",
+  "chapters": 3
+ },
+ {
+  "order": 30,
+  "name": "아모스",
+  "testament": "구약",
+  "chapters": 9
+ },
+ {
+  "order": 31,
+  "name": "오바댜",
+  "testament": "구약",
+  "chapters": 1
+ },
+ {
+  "order": 32,
+  "name": "요나",
+  "testament": "구약",
+  "chapters": 4
+ },
+ {
+  "order": 33,
+  "name": "미가",
+  "testament": "구약",
+  "chapters": 7
+ },
+ {
+  "order": 34,
+  "name": "나훔",
+  "testament": "구약",
+  "chapters": 3
+ },
+ {
+  "order": 35,
+  "name": "하박국",
+  "testament": "구약",
+  "chapters": 3
+ },
+ {
+  "order": 36,
+  "name": "스바냐",
+  "testament": "구약",
+  "chapters": 3
+ },
+ {
+  "order": 37,
+  "name": "학개",
+  "testament": "구약",
+  "chapters": 2
+ },
+ {
+  "order": 38,
+  "name": "스가랴",
+  "testament": "구약",
+  "chapters": 14
+ },
+ {
+  "order": 39,
+  "name": "말라기",
+  "testament": "구약",
+  "chapters": 4
+ },
+ {
+  "order": 40,
+  "name": "마태복음",
+  "testament": "신약",
+  "chapters": 28
+ },
+ {
+  "order": 41,
+  "name": "마가복음",
+  "testament": "신약",
+  "chapters": 16
+ },
+ {
+  "order": 42,
+  "name": "누가복음",
+  "testament": "신약",
+  "chapters": 24
+ },
+ {
+  "order": 43,
+  "name": "요한복음",
+  "testament": "신약",
+  "chapters": 21
+ },
+ {
+  "order": 44,
+  "name": "사도행전",
+  "testament": "신약",
+  "chapters": 28
+ },
+ {
+  "order": 45,
+  "name": "로마서",
+  "testament": "신약",
+  "chapters": 16
+ },
+ {
+  "order": 46,
+  "name": "고린도전서",
+  "testament": "신약",
+  "chapters": 16
+ },
+ {
+  "order": 47,
+  "name": "고린도후서",
+  "testament": "신약",
+  "chapters": 13
+ },
+ {
+  "order": 48,
+  "name": "갈라디아서",
+  "testament": "신약",
+  "chapters": 6
+ },
+ {
+  "order": 49,
+  "name": "에베소서",
+  "testament": "신약",
+  "chapters": 6
+ },
+ {
+  "order": 50,
+  "name": "빌립보서",
+  "testament": "신약",
+  "chapters": 4
+ },
+ {
+  "order": 51,
+  "name": "골로새서",
+  "testament": "신약",
+  "chapters": 4
+ },
+ {
+  "order": 52,
+  "name": "데살로니가전서",
+  "testament": "신약",
+  "chapters": 5
+ },
+ {
+  "order": 53,
+  "name": "데살로니가후서",
+  "testament": "신약",
+  "chapters": 3
+ },
+ {
+  "order": 54,
+  "name": "디모데전서",
+  "testament": "신약",
+  "chapters": 6
+ },
+ {
+  "order": 55,
+  "name": "디모데후서",
+  "testament": "신약",
+  "chapters": 4
+ },
+ {
+  "order": 56,
+  "name": "디도서",
+  "testament": "신약",
+  "chapters": 3
+ },
+ {
+  "order": 57,
+  "name": "빌레몬서",
+  "testament": "신약",
+  "chapters": 1
+ },
+ {
+  "order": 58,
+  "name": "히브리서",
+  "testament": "신약",
+  "chapters": 13
+ },
+ {
+  "order": 59,
+  "name": "야고보서",
+  "testament": "신약",
+  "chapters": 5
+ },
+ {
+  "order": 60,
+  "name": "베드로전서",
+  "testament": "신약",
+  "chapters": 5
+ },
+ {
+  "order": 61,
+  "name": "베드로후서",
+  "testament": "신약",
+  "chapters": 3
+ },
+ {
+  "order": 62,
+  "name": "요한일서",
+  "testament": "신약",
+  "chapters": 5
+ },
+ {
+  "order": 63,
+  "name": "요한이서",
+  "testament": "신약",
+  "chapters": 1
+ },
+ {
+  "order": 64,
+  "name": "요한삼서",
+  "testament": "신약",
+  "chapters": 1
+ },
+ {
+  "order": 65,
+  "name": "유다서",
+  "testament": "신약",
+  "chapters": 1
+ },
+ {
+  "order": 66,
+  "name": "요한계시록",
+  "testament": "신약",
+  "chapters": 22
+ }
+]
